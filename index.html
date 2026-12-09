@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Nothing but this page's own two files may load, and nothing is sent anywhere. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Perron</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Perron</h1>
+  <p id="status">A connection was shared with you.</p>
+  <a id="open" class="button" href="#" hidden>Open in Perron</a>
+  <p class="small">The connection is in the link itself, after the #. Browsers never send that part to this website: it goes from the link straight to the app.</p>
+</main>
+<script src="open.js"></script>
+</body>
+</html>
